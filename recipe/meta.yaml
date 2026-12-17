@@ -3,7 +3,7 @@
 
 package:
   name: r-neldermead
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e7199002ffae4a7f272dc5c74a244afdec31505c2e6a23a2383af33ed6f4bf96
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
